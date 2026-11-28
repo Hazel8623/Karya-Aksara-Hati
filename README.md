@@ -4,7 +4,7 @@ Sistem kendali kursor virtual berbasis Computer Vision (OpenCV & algoritma CSRT)
 
 ## Teknologi yang Digunakan
 * **Bahasa Pemrograman:** Python 3.x
-* **Library:** OpenCV (`opencv-contrib-python`), PyAutoGUI / library pendukung lainnya *(sesuaikan dengan import di kodemu)*
+* **Library:** OpenCV (`opencv-contrib-python`), PyAutoGUI / library pendukung lainnya
 
 ## Cara Menjalankan Program
 1. Pastikan Python dan webcam sudah terpasang.
